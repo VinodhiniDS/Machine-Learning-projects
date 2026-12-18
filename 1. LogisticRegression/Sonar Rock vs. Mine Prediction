@@ -1,0 +1,14 @@
+*Sonar Rock vs. Mine Prediction*
+A machine learning classification project that predicts whether an underwater object is a metal mine (M) or a rock (R) based on sonar frequency bounce-back signals.
+
+*Overview*
+Submarines and naval vessels rely on SONAR (Sound Navigation and Ranging) to detect underwater hazards. This project uses supervised machine learning to analyze 60 frequency-band energy readings and classify objects accurately, helping reduce false alarms while catching real threats.
+
+*Dataset*
+• Source: UCI Machine Learning Repository – Connectionist Bench (Sonar, Mines vs. Rocks)
+
+• Instances: 208 samples (111 mines, 97 rocks)
+
+• Features: 60 continuous numerical attributes (0.0 to 1.0) representing signal energy across different frequency bands
+
+• Target: M (Mine) or R (Rock)
